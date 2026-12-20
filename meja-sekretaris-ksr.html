@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Meja Sekretaris KSR PMI UMK Jaksel</title>
+<meta name="claude:search" content="Halaman kerja sekretaris organisasi KSR PMI UMK Jaksel. Berisi checklist tiga proker (sistem administrasi, template, kalender), SOP administrasi, generator nama file, daftar template surat dengan placeholder, linimasa 6 bulan, dan register surat sederhana. Bertema merah PMI dengan navigasi bawah ala aplikasi, dan kerangka Area Pengurus untuk tautan penting.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f5f7;--card:#fff;--ink:#1b2430;--mute:#5d6877;--line:#dde1e7;--red:#e31b23;--redbg:#fbe9ec;--ok:#1d7a4a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12161c;--card:#1b222b;--ink:#e9edf2;--mute:#9aa6b5;--line:#2d3744;--red:#ef5a70;--redbg:#3a1d24;--ok:#5ccf93;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12161c;--card:#1b222b;--ink:#e9edf2;--mute:#9aa6b5;--line:#2d3744;--red:#ef5a70;--redbg:#3a1d24;--ok:#5ccf93;color-scheme:dark}
+*{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif}
+header{position:relative;background:var(--red);color:#fff;padding:22px 18px 14px}
+.tg{position:absolute;right:14px;top:18px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.7);color:#fff;padding:6px 12px;font-size:.85rem}
+:root[data-theme="dark"] header{background:#8f1a26}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) header{background:#8f1a26}}
+header h1{margin:0;font-size:1.5rem;font-weight:800;letter-spacing:-.01em}
+header p{margin:2px 0 0;opacity:.9;font-size:.92rem}
+nav{display:flex;position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px);z-index:5}
+.q{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:18px}
+.q a{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px;text-decoration:none;color:var(--ink);font-weight:600}
+.q a span{display:block;font-weight:400;font-size:.85rem;color:var(--mute)}
+.q a i{font-style:normal;color:var(--red);font-size:1.3rem;display:block}
+.tag{display:inline-block;background:var(--redbg);color:var(--red);border-radius:4px;padding:1px 8px;font-size:.8rem;font-weight:600}
+a.btn{display:inline-block;margin-top:8px;background:var(--red);color:#fff;border-radius:6px;padding:7px 14px;font-weight:600;text-decoration:none}
+a.btn:not([href]){opacity:.4;pointer-events:none}
+nav a{flex:1;text-align:center;padding:8px 2px 9px;color:var(--mute);text-decoration:none;font-weight:600;font-size:.76rem;border-top:3px solid transparent;line-height:1.25}
+nav a i{display:block;font-style:normal;font-size:1.25rem}
+nav a.on{color:var(--red);border-top-color:var(--red)}
+main{max-width:760px;margin:0 auto;padding:18px 16px 100px}
+section{display:none}section.on{display:block}
+h2{font-size:1.25rem;margin:0 0 12px}
+h3{font-size:1rem;margin:20px 0 6px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-bottom:12px}
+.mute{color:var(--mute);font-size:.9rem}
+label.chk{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-top:1px solid var(--line)}
+label.chk:first-of-type{border-top:0}
+input[type=checkbox]{width:20px;height:20px;margin-top:2px;accent-color:var(--red);flex:none}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin:6px 0 4px}
+.bar i{display:block;height:100%;background:var(--ok);width:0;transition:width .25s}
+input,select,button{font:inherit;color:var(--ink)}
+input,select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg)}
+button{background:var(--red);color:#fff;border:0;border-radius:6px;padding:9px 14px;font-weight:600;cursor:pointer}
+button.ghost{background:transparent;color:var(--red);border:1px solid var(--red)}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.grid{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+code,.out{font-family:ui-monospace,Menlo,monospace;font-size:.88rem;background:var(--redbg);padding:2px 6px;border-radius:4px;word-break:break-all}
+.out{display:block;padding:10px;margin:10px 0}
+ol,ul{padding-left:20px;margin:6px 0}
+.tpl{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.tpl button{padding:6px 10px;font-size:.85rem;flex:none}
+.tl{border-left:3px solid var(--red);margin-left:6px;padding-left:14px}
+.tl div{margin-bottom:14px}
+.tl b{display:block}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:20px;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.s{opacity:1}
+</style>
+</head>
+<body>
+<header><button class="tg" id="tg" type="button">Gelap</button><h1>✚ KSR PMI UMK Jaksel</h1><p>Meja Sekretaris · Loyalitas untuk Kemanusiaan</p></header>
+<nav id="nav">
+<a href="#beranda"><i>⌂</i>Beranda</a><a href="#sop"><i>▤</i>Administrasi</a><a href="#template"><i>✎</i>Template</a><a href="#kalender"><i>◷</i>Kalender</a><a href="#pengurus"><i>♙</i>Pengurus</a>
+</nav>
+<main>
+
+<section id="beranda">
+<div class="q"><a href="#register"><i>✉</i>Catat surat<span>Register masuk/keluar</span></a><a href="#template"><i>✎</i>Nama file<span>Generator dan template</span></a><a href="#sop"><i>▤</i>SOP<span>Aturan administrasi</span></a><a href="#kalender"><i>◷</i>Linimasa<span>Rencana 6 bulan</span></a></div>
+<div class="box" style="border-left:4px solid var(--red)"><div id="cd" style="font-weight:600">-</div><div id="ct" style="font-size:2rem;font-weight:800;letter-spacing:.02em;line-height:1.2">--:--:--</div><div class="mute">WIB, waktu Jakarta</div></div>
+<h2>Kegiatan terdekat</h2>
+<div id="ev"></div>
+<details class="box"><summary style="cursor:pointer;font-weight:600">Tambah kegiatan</summary>
+<div class="grid" style="margin-top:10px"><div><label for="ed">Tanggal</label><input id="ed" type="date"></div><div><label for="et">Nama kegiatan</label><input id="et" placeholder="Rapat evaluasi"></div></div>
+<p><button id="ea">Tambah kegiatan</button></p></details>
+<h2>Progres proker</h2>
+<div class="box"><b>Proker 1 · Sistem administrasi dan dokumentasi</b>
+<div class="bar"><i data-bar="p1"></i></div><div class="mute" data-pct="p1"></div>
+<div data-list="p1"></div></div>
+<div class="box"><b>Proker 2 · Template administrasi dan dokumentasi</b>
+<div class="bar"><i data-bar="p2"></i></div><div class="mute" data-pct="p2"></div>
+<div data-list="p2"></div></div>
+<div class="box"><b>Proker 3 · Kalender kegiatan</b>
+<div class="bar"><i data-bar="p3"></i></div><div class="mute" data-pct="p3"></div>
+<div data-list="p3"></div></div>
+<p class="mute">Centangan tersimpan di browser ini saja.</p>
+</section>
+
+<section id="sop">
+<h2>SOP administrasi</h2>
+<div class="box"><h3 style="margin-top:0">1. Penamaan file</h3>
+<code>TANGGAL_Jenis Dokumen_Nama Kegiatan</code>
+<p class="mute">Contoh: 2026-01-15_Surat Undangan_Diklat Dasar. Pakai generator di tab Template.</p></div>
+<div class="box"><h3 style="margin-top:0">2. Struktur folder Drive</h3>
+<code>Periode/Nama Kegiatan/{Surat, Proposal, LPJ, Dokumentasi, Absensi}</code>
+<p>Semua file wajib disimpan di Drive, bukan hanya di laptop atau WhatsApp.</p></div>
+<div class="box"><h3 style="margin-top:0">3. Alur surat keluar</h3>
+<ol><li>Pembuat draft memakai template resmi</li><li>Sekretaris cek format dan penomoran</li><li>Ketua atau penanggung jawab menyetujui</li><li>Dicatat di register surat, baru dikirim</li><li>File final (PDF) disimpan di folder kegiatan</li></ol></div>
+<div class="box"><h3 style="margin-top:0">4. Surat masuk</h3>
+<p>Dicatat di register maksimal 1×24 jam, lalu diteruskan ke penanggung jawab.</p></div>
+<div class="box"><h3 style="margin-top:0">5. Dokumentasi</h3>
+<ul><li>Absensi memakai Google Forms</li><li>Foto dan video diunggah maksimal H+3</li><li>Notulen rapat dikirim maksimal H+1</li></ul></div>
+<div class="box"><h3 style="margin-top:0">6. Proposal dan LPJ</h3>
+<ul><li>Proposal selesai minimal H-14 sebelum kegiatan</li><li>LPJ selesai maksimal H+14 setelah kegiatan</li></ul></div>
+<div class="box"><h3 style="margin-top:0">7. Hak akses</h3>
+<p>Pengurus inti: editor. Anggota: viewer. Perubahan akses lewat sekretaris.</p></div>
+<div class="box"><h3 style="margin-top:0">8. Evaluasi bulanan</h3>
+<p>Register terisi? File sesuai penamaan? Folder rapi?</p></div>
+<p class="mute">Batas waktu di atas adalah usulan. Sesuaikan dengan kebiasaan organisasi.</p>
+</section>
+
+<section id="template">
+<h2>Generator nama file</h2>
+<div class="box">
+<div class="grid">
+<div><label for="fd">Tanggal</label><input id="fd" type="date"></div>
+<div><label for="fj">Jenis dokumen</label><select id="fj"><option>Surat Undangan</option><option>Surat Permohonan</option><option>Surat Peminjaman</option><option>Surat Tugas</option><option>Proposal</option><option>LPJ</option><option>Notulen</option><option>Laporan Kegiatan</option></select></div>
+</div>
+<label for="fk" style="display:block;margin-top:10px">Nama kegiatan</label><input id="fk" placeholder="Diklat Dasar">
+<div class="grid" style="margin-top:10px"><div><label for="fs">Status versi</label><select id="fs"><option value="">Tanpa status</option><option value="DRAFT">DRAFT</option><option value="FINAL">FINAL</option></select></div>
+<div><label class="chk" style="padding-top:28px;border:0"><input type="checkbox" id="ft">Mode master template (TPL_)</label></div></div>
+<span class="out" id="fo">-</span>
+<button id="fc">Salin nama file</button></div>
+
+<h2 style="margin-top:24px">Penomor surat</h2>
+<div class="box">
+<div class="grid"><div><label for="nu">Nomor urut</label><input id="nu" type="number" min="1"></div><div><label for="nd">Tanggal surat</label><input id="nd" type="date"></div></div>
+<label for="nk" style="display:block;margin-top:10px">Kode organisasi</label><input id="nk" value="KSR-UMK">
+<span class="out" id="no">-</span>
+<button id="nc">Salin dan naikkan nomor</button>
+<p class="mute">Setelah disalin, nomor urut naik otomatis. Catat nomornya di Register surat sebelum surat dikirim.</p></div>
+
+<h2 style="margin-top:24px">Daftar template</h2>
+<p class="mute">Salin placeholder, lalu tempel di Google Docs. Ganti teks dalam kurung siku saat dipakai.</p>
+<div id="tpls"></div>
+</section>
+
+<section id="kalender">
+<h2>Linimasa 6 bulan</h2>
+<div class="tl">
+<div><b>Bulan 1–2 · Bangun</b>Susun folder Drive, register surat, Forms absensi. Selesaikan template prioritas. Buat Google Calendar KSR dengan warna per jenis kegiatan.</div>
+<div><b>Bulan 3–4 · Jalankan dan sosialisasi</b>Latih pengurus 30 menit soal Drive, template, dan Calendar. Bagikan SOP. Isi register tiap ada surat.</div>
+<div><b>Bulan 5 · Evaluasi</b>Cek apakah sistem dipakai. Rapikan folder dan perbaiki template yang membingungkan.</div>
+<div><b>Bulan 6 · Arsip dan serah terima</b>Pastikan semua file tertata, akses Drive bisa diwariskan, dan SOP diserahkan ke pengurus berikutnya.</div>
+</div>
+<h3>Pengaturan Google Calendar</h3>
+<ul><li>Warna: diklat, bakti sosial, rapat, siaga</li><li>Notifikasi otomatis H-3 dan H-1</li><li>Bagikan tautan ke grup WhatsApp</li><li>Akses edit hanya untuk pengurus inti</li></ul>
+</section>
+
+<section id="pengurus">
+<h2>Area Pengurus <span class="tag">segera hadir</span></h2>
+<p class="mute">Bagian ini disiapkan untuk pengurus lain. Untuk sekarang, simpan tautan penting di sini supaya sekali tap langsung ke tujuan. Tautan tersimpan di browser ini saja.</p>
+<div id="links"></div>
+<h3>Rencana isi</h3>
+<ul><li>Tautan resmi Drive, Form absensi, dan Calendar untuk semua pengurus</li><li>SOP ringkas dan template yang boleh dipakai pengurus</li><li>Pengumuman dan tenggat dari sekretaris</li></ul>
+</section>
+
+<section id="register">
+<h2>Register surat</h2>
+<div class="box">
+<div class="grid">
+<div><label for="rt">Tanggal</label><input id="rt" type="date"></div>
+<div><label for="rj">Jenis</label><select id="rj"><option>Keluar</option><option>Masuk</option></select></div>
+</div>
+<label for="rn" style="display:block;margin-top:10px">Nomor surat</label><input id="rn" placeholder="001/KSR-UMK/I/2026">
+<label for="rp" style="display:block;margin-top:10px">Perihal</label><input id="rp" placeholder="Undangan Diklat Dasar">
+<label for="rl" style="display:block;margin-top:10px">Link file Drive</label><input id="rl" placeholder="https://drive.google.com/...">
+<p><button id="ra">Tambah ke register</button></p></div>
+<div class="wrap"><table><thead><tr><th>Tanggal</th><th>Jenis</th><th>Nomor</th><th>Perihal</th><th></th></tr></thead><tbody id="rb"></tbody></table></div>
+<p id="re" class="mute">Belum ada surat tercatat.</p>
+<p><button class="ghost" id="rc">Salin untuk Google Sheets</button></p>
+<p class="mute">Data tersimpan di browser ini saja. Salin ke Google Sheets secara berkala sebagai arsip utama.</p>
+</section>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+var S={get:function(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function $(i){return document.getElementById(i)}
+function toast(t){var e=$('toast');e.textContent=t;e.className='toast s';setTimeout(function(){e.className='toast'},1400)}
+function copy(t){var ok=function(){toast('Tersalin')};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,function(){fb(t)})}else fb(t);function fb(x){var a=document.createElement('textarea');a.value=x;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){toast('Gagal menyalin')}a.remove()}}
+
+/* tabs via hash */
+var tabs=['beranda','sop','template','kalender','register','pengurus'];
+function route(){var h=location.hash.slice(1);if(tabs.indexOf(h)<0)h='beranda';
+tabs.forEach(function(t){$(t).className=t===h?'on':''});
+[].forEach.call($('nav').children,function(a){a.className=a.getAttribute('href')==='#'+h?'on':''})}
+window.addEventListener('hashchange',route);route();
+
+/* checklist */
+var P={p1:['Struktur folder Drive per periode dan kegiatan','Register surat masuk/keluar di Sheets','Form absensi dan pendaftaran (Forms)','Hak akses pengurus dan anggota diatur','SOP 1 halaman dibagikan','Pelatihan mini 30 menit untuk pengurus','Evaluasi bulanan rutin','Serah terima akses Drive ke periode berikutnya'],
+p2:['Kop surat dan surat keluar','Notulen rapat','Daftar hadir (Forms)','Proposal kegiatan','LPJ','Surat tugas / mandat','Laporan kegiatan singkat','Form evaluasi peserta'],
+p3:['Google Calendar KSR dibuat','Warna per jenis kegiatan','Notifikasi H-3 dan H-1','Tautan dibagikan ke grup WhatsApp','Kegiatan 6 bulan sudah diinput','Kalender disambungkan ke Sheets (opsional)']};
+var done=S.get('ksr-done',{});
+function draw(){Object.keys(P).forEach(function(k){var c=document.querySelector('[data-list='+k+']');c.innerHTML='';var n=0;
+P[k].forEach(function(t,i){var id=k+i,l=document.createElement('label');l.className='chk';var b=document.createElement('input');b.type='checkbox';b.checked=!!done[id];if(b.checked)n++;
+b.onchange=function(){done[id]=b.checked;S.set('ksr-done',done);draw()};l.appendChild(b);l.appendChild(document.createTextNode(t));c.appendChild(l)});
+var p=Math.round(n/P[k].length*100);document.querySelector('[data-bar='+k+']').style.width=p+'%';document.querySelector('[data-pct='+k+']').textContent=n+' dari '+P[k].length+' selesai ('+p+'%)'})}
+draw();
+
+/* filename generator */
+function fn(){var tpl=$('ft').checked,s=$('fs').value;$('fd').disabled=tpl;$('fk').disabled=tpl;$('fs').disabled=tpl;var o;if(tpl){o='TPL_'+$('fj').value}else{o=($('fd').value||'TANGGAL')+'_'+$('fj').value+'_'+($('fk').value.trim()||'Nama Kegiatan');if(s)o+='_'+s}$('fo').textContent=o}
+$('fd').value=new Date().toISOString().slice(0,10);
+['fd','fj','fk','fs','ft'].forEach(function(i){$(i).addEventListener('input',fn)});fn();
+$('fc').onclick=function(){copy($('fo').textContent)};
+
+/* templates */
+var T0=[['Kop surat','KSR PMI Unit UMK Jakarta Selatan\n[ALAMAT SEKRETARIAT] · [KONTAK] · [EMAIL]'],
+['Surat keluar','Nomor : [NOMOR SURAT]\nLampiran : [JUMLAH]\nPerihal : [PERIHAL]\n\nKepada Yth.\n[NAMA PENERIMA]\ndi [TEMPAT]\n\nDengan hormat,\n[ISI SURAT: latar belakang, maksud, hari/tanggal, tempat]\n\nDemikian surat ini kami sampaikan. Atas perhatian dan kerja samanya kami ucapkan terima kasih.\n\n[KOTA], [TANGGAL]\nKetua                          Sekretaris\n[NAMA KETUA]                   [NAMA SEKRETARIS]'],
+['Notulen rapat','NOTULEN RAPAT [NAMA RAPAT]\nHari/tanggal : [TANGGAL]\nWaktu/tempat : [WAKTU] / [TEMPAT]\nPemimpin rapat : [NAMA]\nNotulis : [NAMA]\nPeserta hadir : [JUMLAH] (daftar hadir terlampir)\n\nAgenda:\n1. [AGENDA]\n\nPembahasan dan keputusan:\n1. [POIN]\n\nTindak lanjut:\n[TUGAS] - [PENANGGUNG JAWAB] - [TENGGAT]'],
+['Proposal kegiatan','BAB I Pendahuluan: latar belakang, tujuan, manfaat\nBAB II Gambaran kegiatan: [NAMA KEGIATAN], [TANGGAL], [TEMPAT], sasaran, susunan acara\nBAB III Kepanitiaan\nBAB IV Rencana anggaran biaya\nBAB V Penutup\nLampiran: [LAMPIRAN]'],
+['LPJ','BAB I Pendahuluan\nBAB II Pelaksanaan: [NAMA KEGIATAN], [TANGGAL], jumlah peserta, ringkasan acara\nBAB III Evaluasi: capaian, kendala, saran\nBAB IV Laporan keuangan: pemasukan, pengeluaran, sisa dana\nBAB V Penutup\nLampiran: dokumentasi, absensi, nota'],
+['Surat tugas','SURAT TUGAS\nNomor : [NOMOR SURAT]\n\nKetua KSR PMI Unit UMK Jakarta Selatan menugaskan:\nNama : [NAMA]\nJabatan : [JABATAN]\nUntuk : [TUGAS] pada [TANGGAL] di [TEMPAT].\n\n[KOTA], [TANGGAL]\n[NAMA KETUA]'],
+['Laporan kegiatan singkat','Kegiatan : [NAMA KEGIATAN]\nTanggal/tempat : [TANGGAL] / [TEMPAT]\nPeserta : [JUMLAH]\nRingkasan : [RINGKASAN]\nKendala : [KENDALA]\nTindak lanjut : [TINDAK LANJUT]\nDokumentasi : [LINK FOLDER DRIVE]'],
+['Form evaluasi peserta (Forms)','Pertanyaan: kepuasan materi (1-5), kepuasan panitia (1-5), bagian paling bermanfaat, hal yang perlu diperbaiki, saran kegiatan berikutnya.']];
+var T=[
+['Kop surat',`KORPS SUKARELA PMI\nUNIT UNIVERSITAS MUHAMMADIYAH [KAMPUS] JAKARTA SELATAN\nSekretariat: [ALAMAT LENGKAP]\nEmail: [EMAIL] | Instagram: [AKUN] | Telp/WA: [NOMOR]\n==========================================================`],
+['Surat undangan',`Nomor     : [NOMOR SURAT]\nLampiran  : [JUMLAH LAMPIRAN / -]\nPerihal   : Undangan [NAMA KEGIATAN]\n\nKepada Yth.\n[NAMA / JABATAN PENERIMA]\ndi tempat\n\nAssalamualaikum Warahmatullahi Wabarakatuh,\n\nSalam sejahtera bagi kita semua. Sehubungan dengan akan dilaksanakannya [NAMA KEGIATAN], kami mengundang Bapak/Ibu/Saudara/i untuk hadir pada:\n\nHari/tanggal : [HARI, TANGGAL]\nWaktu        : [JAM] WIB s.d. selesai\nTempat       : [TEMPAT]\nAcara        : [AGENDA SINGKAT]\nPakaian      : [DRESS CODE]\n\nDemikian undangan ini kami sampaikan. Atas perhatian dan kehadirannya kami ucapkan terima kasih.\n\nWassalamualaikum Warahmatullahi Wabarakatuh.\n\nJakarta, [TANGGAL SURAT]\n\nKetua Umum                    Sekretaris\n\n\n[NAMA KETUA]                  [NAMA SEKRETARIS]\nNIM. [NIM]                    NIM. [NIM]\n\nMengetahui,\n[PEMBINA / KETUA PMI / PEJABAT TERKAIT]`],
+['Surat permohonan',`Nomor     : [NOMOR SURAT]\nLampiran  : [JUMLAH / -]\nPerihal   : Permohonan [JENIS PERMOHONAN: izin kegiatan / dana / narasumber / tempat]\n\nKepada Yth.\n[NAMA / JABATAN]\n[INSTANSI]\ndi [KOTA]\n\nDengan hormat,\n\nSehubungan dengan akan diselenggarakannya [NAMA KEGIATAN] oleh KSR PMI Unit [KAMPUS] Jakarta Selatan pada:\n\nHari/tanggal : [TANGGAL]\nTempat       : [TEMPAT]\nPeserta      : [JUMLAH] orang\n\nmaka kami memohon [RINCIAN PERMOHONAN: misal izin penggunaan ruangan, bantuan dana sebesar Rp [NOMINAL], atau kesediaan menjadi pemateri].\n\nSebagai bahan pertimbangan, terlampir proposal kegiatan. Besar harapan kami permohonan ini dapat dikabulkan. Atas perhatian dan kerja samanya kami ucapkan terima kasih.\n\nJakarta, [TANGGAL SURAT]\nKetua Umum                    Sekretaris\n[NAMA KETUA]                  [NAMA SEKRETARIS]`],
+['Surat peminjaman',`Nomor     : [NOMOR SURAT]\nPerihal   : Peminjaman [NAMA BARANG / TEMPAT]\n\nKepada Yth.\n[PENANGGUNG JAWAB ASET / BAGIAN SARANA]\ndi tempat\n\nDengan hormat,\n\nUntuk keperluan [NAMA KEGIATAN], kami mengajukan peminjaman:\n\n1. [BARANG/TEMPAT] sejumlah [JUMLAH]\n2. [BARANG/TEMPAT] sejumlah [JUMLAH]\n\nWaktu peminjaman : [TANGGAL MULAI] s.d. [TANGGAL SELESAI]\nPenanggung jawab : [NAMA] ([NO. WA])\n\nKami bertanggung jawab menjaga dan mengembalikan barang dalam kondisi baik. Terima kasih atas bantuannya.\n\nJakarta, [TANGGAL SURAT]\nKetua Umum                    Sekretaris\n[NAMA KETUA]                  [NAMA SEKRETARIS]`],
+['Surat tugas / mandat',`SURAT TUGAS\nNomor: [NOMOR SURAT]\n\nYang bertanda tangan di bawah ini:\nNama    : [NAMA KETUA]\nJabatan : Ketua Umum KSR PMI Unit [KAMPUS] Jakarta Selatan\n\nMenugaskan kepada:\nNo | Nama | NIM | Jabatan/Peran\n1  | [NAMA] | [NIM] | [PERAN]\n2  | [NAMA] | [NIM] | [PERAN]\n\nUntuk [URAIAN TUGAS: misal mengikuti diklat / bertugas siaga / mewakili organisasi di ...] yang dilaksanakan pada:\nHari/tanggal : [TANGGAL]\nTempat       : [TEMPAT]\n\nDemikian surat tugas ini dibuat untuk dilaksanakan dengan penuh tanggung jawab.\n\nJakarta, [TANGGAL SURAT]\n[NAMA KETUA]\nKetua Umum`],
+['Surat izin kegiatan',`Nomor     : [NOMOR SURAT]\nPerihal   : Izin Pelaksanaan [NAMA KEGIATAN]\n\nKepada Yth.\n[WAKIL REKTOR III / KEMAHASISWAAN / PEMBINA]\ndi tempat\n\nDengan hormat,\n\nKami bermaksud melaksanakan [NAMA KEGIATAN] dengan rincian:\nHari/tanggal : [TANGGAL]\nTempat       : [TEMPAT]\nPeserta      : [JUMLAH] orang\nPenanggung jawab : [NAMA] ([NO. WA])\n\nKegiatan ini akan mengikuti ketentuan dan tata tertib yang berlaku. Terlampir proposal kegiatan. Mohon izin dan arahannya.\n\nJakarta, [TANGGAL SURAT]\nKetua Umum                    Sekretaris\n[NAMA KETUA]                  [NAMA SEKRETARIS]`],
+['Notulen rapat',`NOTULEN RAPAT [NAMA RAPAT]\nKSR PMI Unit [KAMPUS] Jakarta Selatan\n\nHari/tanggal   : [HARI, TANGGAL]\nWaktu          : [JAM MULAI] - [JAM SELESAI] WIB\nTempat/media   : [TEMPAT / LINK ZOOM-MEET]\nPimpinan rapat : [NAMA]\nNotulis        : [NAMA]\nPeserta hadir  : [JUMLAH] dari [TOTAL] pengurus (daftar hadir terlampir)\nQuorum         : [TERPENUHI / TIDAK]\n\nAGENDA\n1. Pembukaan\n2. [AGENDA UTAMA]\n3. Lain-lain\n4. Penutup\n\nPEMBAHASAN\n1. [AGENDA 1]\n   - Usulan: [NAMA] : [USUL]\n   - Tanggapan: [RINGKASAN]\n   - Keputusan: [KEPUTUSAN]\n\nTINDAK LANJUT\nNo | Tugas | Penanggung jawab | Tenggat | Status\n1  | [TUGAS] | [NAMA] | [TANGGAL] | [ ]\n\nRapat berikutnya: [TANGGAL, WAKTU, TEMPAT]\n\nNotulis                       Pimpinan rapat\n[NAMA]                        [NAMA]`],
+['Daftar hadir (kolom Forms)',`Judul form: Daftar Hadir [NAMA KEGIATAN] - [TANGGAL]\nKolom wajib:\n1. Nama lengkap (jawaban singkat)\n2. NIM (jawaban singkat)\n3. Divisi / angkatan (pilihan ganda)\n4. Status kehadiran: Hadir / Izin / Sakit\n5. Alasan (khusus izin/sakit, opsional)\n\nPengaturan: kumpulkan alamat email, batasi 1 tanggapan, hubungkan ke Google Sheets.\nTips: buat QR code dari link form dan tempel di pintu masuk.`],
+['Proposal kegiatan',`PROPOSAL KEGIATAN\n[NAMA KEGIATAN]\n[TEMA / TAGLINE]\nKSR PMI Unit [KAMPUS] Jakarta Selatan\n[TAHUN]\n\nLEMBAR PENGESAHAN: ketua pelaksana, ketua umum, pembina, pejabat terkait\nDAFTAR ISI\n\nBAB I PENDAHULUAN\nA. Latar belakang: [MASALAH / KEBUTUHAN YANG MENDASARI KEGIATAN]\nB. Dasar hukum / acuan: [AD/ART, PROGRAM KERJA, DLL]\nC. Tujuan: 1. [TUJUAN]  2. [TUJUAN]\nD. Manfaat: [BAGI PESERTA, ORGANISASI, MASYARAKAT]\nE. Sasaran: [SASARAN] sebanyak [JUMLAH] orang\n\nBAB II GAMBARAN KEGIATAN\nA. Nama kegiatan: [NAMA]\nB. Waktu dan tempat: [TANGGAL], [TEMPAT]\nC. Bentuk kegiatan: [DARING / LURING]\nD. Susunan acara (rundown): [JAM] - [ACARA] - [PIC]\nE. Pemateri / narasumber: [NAMA, INSTANSI]\n\nBAB III KEPANITIAAN\nPelindung: [NAMA]  Penanggung jawab: [NAMA]\nKetua pelaksana: [NAMA]  Sekretaris: [NAMA]  Bendahara: [NAMA]\nDivisi: acara, humas, dokumentasi, konsumsi, perlengkapan, medis [NAMA]\n\nBAB IV RENCANA ANGGARAN BIAYA\nPemasukan: [SUMBER] Rp [NOMINAL]\nPengeluaran: [POS] | [VOLUME] | [HARGA SATUAN] | [TOTAL]\nTotal: Rp [NOMINAL]\n\nBAB V PENUTUP\n[KALIMAT PENUTUP]\n\nLAMPIRAN: struktur panitia, rundown detail, surat izin, CV pemateri`],
+['LPJ',`LAPORAN PERTANGGUNGJAWABAN\n[NAMA KEGIATAN]\nKSR PMI Unit [KAMPUS] Jakarta Selatan\n[TAHUN]\n\nLEMBAR PENGESAHAN\nDAFTAR ISI\n\nBAB I PENDAHULUAN\nA. Latar belakang singkat\nB. Tujuan kegiatan\nC. Ringkasan: [NAMA KEGIATAN] terlaksana pada [TANGGAL] di [TEMPAT] dengan [JUMLAH] peserta dari target [TARGET]\n\nBAB II PELAKSANAAN KEGIATAN\nA. Susunan panitia (realisasi)\nB. Rundown realisasi: [JAM] - [ACARA] - [CATATAN]\nC. Rekap peserta: [HADIR] / [TERDAFTAR]\nD. Hasil kegiatan: [CAPAIAN]\n\nBAB III EVALUASI\nA. Faktor pendukung: [POIN]\nB. Kendala: [POIN]\nC. Hasil evaluasi peserta: [SKOR RATA-RATA, KUTIPAN SARAN]\nD. Rekomendasi: [POIN]\n\nBAB IV LAPORAN KEUANGAN\nPemasukan: [SUMBER] Rp [NOMINAL]\nPengeluaran: [POS] Rp [NOMINAL]\nSaldo: Rp [NOMINAL]  (selisih dengan RAB: Rp [NOMINAL])\n\nBAB V PENUTUP\n\nLAMPIRAN: daftar hadir, nota/kuitansi, foto dokumentasi, notulen evaluasi, link folder Drive`],
+['Laporan kegiatan singkat',`LAPORAN KEGIATAN\nKegiatan        : [NAMA KEGIATAN]\nHari/tanggal    : [TANGGAL]\nTempat          : [TEMPAT]\nPenanggung jawab: [NAMA]\nPeserta         : [HADIR] orang\n\nRingkasan: [2-3 KALIMAT APA YANG TERJADI]\nHasil: [CAPAIAN / DATA KORBAN / LAYANAN YANG DIBERIKAN]\nKendala: [KENDALA]\nRekomendasi: [SARAN]\nDokumentasi: [LINK FOLDER DRIVE]\n\nDibuat oleh: [NAMA], [TANGGAL]`],
+['Form evaluasi peserta (Forms)',`Judul: Evaluasi [NAMA KEGIATAN]\n\nSkala 1-5 (sangat kurang - sangat baik):\n1. Kesesuaian materi dengan kebutuhan\n2. Kualitas pemateri / instruktur\n3. Kinerja panitia\n4. Kenyamanan tempat dan fasilitas\n5. Ketepatan waktu acara\n\nJawaban singkat:\n6. Bagian yang paling bermanfaat\n7. Hal yang perlu diperbaiki\n8. Saran untuk kegiatan berikutnya\n\nPilihan: Apakah Anda mau ikut kegiatan KSR berikutnya? Ya / Mungkin / Tidak`]
+];
+var tp=$('tpls');T.forEach(function(t){var d=document.createElement('div');d.className='box tpl';var l=document.createElement('div');l.innerHTML='<b></b><div class="mute"></div>';l.firstChild.textContent=t[0];l.lastChild.textContent=t[1].split('\n')[0].slice(0,70);
+var b=document.createElement('button');b.textContent='Salin';b.onclick=function(){copy(t[1])};d.appendChild(l);d.appendChild(b);tp.appendChild(d)});
+
+/* register */
+var R=S.get('ksr-reg',[]);
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function rdraw(){var b=$('rb');b.innerHTML='';R.forEach(function(r,i){var tr=document.createElement('tr');
+tr.innerHTML='<td>'+esc(r.t)+'</td><td>'+esc(r.j)+'</td><td>'+esc(r.n)+'</td><td>'+esc(r.p)+'</td><td></td>';
+var x=document.createElement('button');x.className='ghost';x.style.padding='3px 8px';x.textContent='Hapus';x.onclick=function(){if(x.dataset.s){R.splice(i,1);S.set('ksr-reg',R);rdraw()}else{x.dataset.s=1;x.textContent='Yakin?'}};tr.lastChild.appendChild(x);b.appendChild(tr)});
+$('re').style.display=R.length?'none':'block'}
+$('rt').value=new Date().toISOString().slice(0,10);
+$('ra').onclick=function(){if(!$('rn').value.trim()||!$('rp').value.trim()){toast('Isi nomor dan perihal');return}
+R.push({t:$('rt').value,j:$('rj').value,n:$('rn').value.trim(),p:$('rp').value.trim(),l:$('rl').value.trim()});S.set('ksr-reg',R);$('rn').value='';$('rp').value='';$('rl').value='';rdraw();toast('Tercatat')};
+$('rc').onclick=function(){if(!R.length){toast('Register kosong');return}copy(R.map(function(r){return [r.t,r.j,r.n,r.p,r.l].join('\t')}).join('\n'))};
+rdraw();
+</script>
+<script>
+var L=[['drive','Folder Drive periode'],['sheet','Register surat (Sheets)'],['form','Form absensi'],['cal','Google Calendar KSR']];
+var LK=S.get('ksr-links',{});var lb=$('links');
+L.forEach(function(x){var d=document.createElement('div');d.className='box';var lab=document.createElement('label');lab.textContent=x[1];lab.htmlFor='l-'+x[0];var i=document.createElement('input');i.id='l-'+x[0];i.placeholder='https://...';i.value=LK[x[0]]||'';var a=document.createElement('a');a.className='btn';a.textContent='Buka';a.target='_blank';a.rel='noopener';
+function u(){var v=i.value.trim();if(v.indexOf('https://')===0)a.href=v;else a.removeAttribute('href')}
+i.oninput=function(){LK[x[0]]=i.value.trim();S.set('ksr-links',LK);u()};u();d.appendChild(lab);d.appendChild(i);d.appendChild(a);lb.appendChild(d)});
+</script>
+<script>
+var EV=S.get('ksr-events',null);
+if(!EV){EV=[{d:'2026-12-26',t:'Pelantikan pengurus KSR PMI UMK Jaksel'},{d:'2026-12-26',t:'Hari Relawan PMI'}];S.set('ksr-events',EV)}
+function jk(){var p=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jakarta',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());return p}
+function dn(s){var a=s.split('-');return Date.UTC(+a[0],+a[1]-1,+a[2])/86400000}
+function fd(s){return new Date(dn(s)*86400000).toLocaleDateString('id-ID',{timeZone:'UTC',weekday:'long',day:'numeric',month:'long',year:'numeric'})}
+var lastKey='';
+function evdraw(){var k=jk(),box=$('ev');box.innerHTML='';
+var up=EV.map(function(e,i){return {e:e,i:i}}).filter(function(x){return x.e.d>=k}).sort(function(a,b){return a.e.d<b.e.d?-1:a.e.d>b.e.d?1:0});
+if(!up.length){box.innerHTML='<p class="mute">Belum ada kegiatan mendatang. Tambahkan di bawah.</p>';return}
+up.forEach(function(x){var n=dn(x.e.d)-dn(k),lab=n===0?'Hari ini':n===1?'Besok':n+' hari lagi';
+var d=document.createElement('div');d.className='box tpl';var l=document.createElement('div');var b=document.createElement('b');b.textContent=x.e.t;var m=document.createElement('div');m.className='mute';m.textContent=fd(x.e.d);var g=document.createElement('span');g.className='tag';g.textContent=lab;
+l.appendChild(b);l.appendChild(m);l.appendChild(g);
+var nd=new Date((dn(x.e.d)+1)*86400000).toISOString().slice(0,10).replace(/-/g,'');
+var ca=document.createElement('a');ca.className='btn';ca.style.marginLeft='8px';ca.textContent='Tambah ke Calendar';ca.target='_blank';ca.rel='noopener';
+ca.href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(x.e.t)+'&dates='+x.e.d.replace(/-/g,'')+'/'+nd+'&details='+encodeURIComponent('Dari Meja Sekretaris KSR PMI UMK Jaksel');
+l.appendChild(ca);
+var r=document.createElement('button');r.className='ghost';r.textContent='Hapus';r.onclick=function(){if(r.dataset.s){EV.splice(x.i,1);S.set('ksr-events',EV);evdraw()}else{r.dataset.s=1;r.textContent='Yakin?'}};
+d.appendChild(l);d.appendChild(r);box.appendChild(d)})}
+function tick(){var n=new Date();$('cd').textContent=n.toLocaleDateString('id-ID',{timeZone:'Asia/Jakarta',weekday:'long',day:'numeric',month:'long',year:'numeric'});
+$('ct').textContent=n.toLocaleTimeString('en-GB',{timeZone:'Asia/Jakarta',hour12:false});
+var k=jk();if(k!==lastKey){lastKey=k;evdraw()}}
+$('ed').value=jk();
+$('ea').onclick=function(){var t=$('et').value.trim();if(!t||!$('ed').value){toast('Isi tanggal dan nama kegiatan');return}EV.push({d:$('ed').value,t:t});S.set('ksr-events',EV);$('et').value='';evdraw();toast('Kegiatan ditambahkan')};
+tick();setInterval(tick,1000);
+</script>
+<script>
+var root=document.documentElement,TH=S.get('ksr-theme',null);
+function eff(){var t=root.getAttribute('data-theme');if(t)return t;return window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}
+function thLabel(){var d=eff()==='dark';$('tg').textContent=d?'☀ Terang':'☾ Gelap';$('tg').setAttribute('aria-label',d?'Ganti ke tema terang':'Ganti ke tema gelap')}
+if(TH)root.setAttribute('data-theme',TH);thLabel();
+$('tg').onclick=function(){TH=eff()==='dark'?'light':'dark';root.setAttribute('data-theme',TH);S.set('ksr-theme',TH);thLabel()};
+</script>
+<script>
+var RM=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
+$('nu').value=S.get('ksr-nomor',1);$('nd').value=new Date().toISOString().slice(0,10);
+function nm(){var n=String(Math.max(1,parseInt($('nu').value,10)||1));while(n.length<3)n='0'+n;var d=($('nd').value||new Date().toISOString().slice(0,10)).split('-');$('no').textContent=n+'/'+($('nk').value.trim()||'KSR-UMK')+'/'+RM[+d[1]-1]+'/'+d[0]}
+['nu','nd','nk'].forEach(function(i){$(i).addEventListener('input',nm)});nm();
+$('nc').onclick=function(){copy($('no').textContent);var v=(parseInt($('nu').value,10)||1)+1;$('nu').value=v;S.set('ksr-nomor',v);nm()};
+fn();
+</script>
+</body>
+</html>
